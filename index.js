@@ -12,6 +12,7 @@ app.post('/add',(req,res)=>{
     email
   })
 })
+console.log("kl");
 app.listen(3000,()=>{
 console.log(`server is connected on ${PORT}`);
-})
+  })
